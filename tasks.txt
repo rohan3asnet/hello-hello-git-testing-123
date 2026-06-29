@@ -1,1 +1,7 @@
+
 []complete git initialization tutorial with senior dev
+
+
+Critical tasks:
+[] fix production bug
+
