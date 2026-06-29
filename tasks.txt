@@ -1,4 +1,5 @@
-[]complete git initialization tutorial
+[]complete git initialization tutorial by Tuesday
+
 
 Critical tasks:
 [] fix production bug
